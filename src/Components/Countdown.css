@@ -1,0 +1,47 @@
+input{
+    border: none;
+    width: 60%;
+}
+#main{
+    /* background: red; */
+    width: 90vw;
+}
+#counddown-container{
+    /* background: red; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* background: #000; */
+}
+#time-date{
+    height: 5vh;
+    background: rgb(234, 236, 234);
+}
+#button{
+    padding: 0.5rem 1.5rem;
+    background: rgb(158, 208, 239);
+    border-radius: 5px;
+    color: rgb(7, 7, 7);
+    font-weight: 600;
+    border: none;
+}
+#countdown-timer{
+    display: flex;
+    background-color: rgba(69, 245, 78, 0.589);
+    align-items: center;
+    justify-content: space-between;
+    height: 25vh;
+    padding: 1rem;
+    margin-top: 2rem;
+    border-radius: 2rem;
+
+}
+#countdown-timer li {
+    list-style-type: none;
+    font-size: 20px;
+    
+}
+#countdown-timer span{
+    color: rgb(90, 89, 89);
+    margin-right: 10px;
+}

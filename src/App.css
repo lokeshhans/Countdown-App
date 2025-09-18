@@ -1,0 +1,7 @@
+body{
+  font-family: sans-serif;
+  background: bisque;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
